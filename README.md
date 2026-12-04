@@ -5,7 +5,8 @@ A responsive, single-page website for BisenLabs Digital using a premium black-an
 ## Files
 - `index.html` — page structure and content
 - `styles.css` — responsive styling
-- `script.js` — mobile navigation, current year and email-based enquiry form
+- `script.js` — mobile navigation and current year
+- Contact form submissions are handled by FormSubmit and emailed to `deepakbisen.gh@gmail.com`
 
 ## Before publishing
 1. Confirm the business name and domain availability.

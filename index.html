@@ -73,14 +73,16 @@
 
     <section class="contact section" id="contact">
       <div class="contact-copy"><p class="eyebrow">HAVE A PROJECT IN MIND?</p><h2>Let's build<br><em>something useful.</em></h2><p>Tell us a little about your idea. We'll get back to you to discuss the scope and next steps.</p><div class="contact-detail"><span>EMAIL</span><a href="mailto:deepakbisen.gh@gmail.com">deepakbisen.gh@gmail.com</a></div><div class="contact-detail"><span>LOCATION</span><p>India · Remote projects welcome</p></div></div>
-      <form class="contact-form" id="contactForm">
+      <form class="contact-form" id="contactForm" action="https://formsubmit.co/deepakbisen.gh@gmail.com" method="POST">
+        <input type="hidden" name="_subject" value="New project enquiry - BisenLabs Digital">
+        <input type="hidden" name="_template" value="table">
+        <input type="text" name="_honey" tabindex="-1" autocomplete="off" style="display:none">
         <label>Your name<input name="name" required placeholder="Name"></label>
         <label>Email address<input type="email" name="email" required placeholder="you@example.com"></label>
-        <label>What do you need?<select name="service"><option>Website development</option><option>Custom software</option><option>Backend / API development</option><option>Digital design support</option><option>Other</option></select></label>
+        <label>What do you need?<select name="service" required><option value="" disabled selected>Select a service</option><option>Website development</option><option>Custom software</option><option>Backend / API development</option><option>Digital design support</option><option>Other</option></select></label>
         <label>Project details<textarea name="message" rows="4" required placeholder="Briefly describe your project..."></textarea></label>
         <button class="button button-gold" type="submit">Send enquiry <span>↗</span></button>
-        <p class="form-note">This form opens your email application with a pre-filled message. It does not store submissions online.</p>
-        <p class="form-status" id="formStatus" aria-live="polite"></p>
+        <p class="form-note">Your enquiry will be securely forwarded to our business email. Please do not include passwords or sensitive personal information.</p>
       </form>
     </section>
   </main>
